@@ -22,6 +22,9 @@ Update dependency `@csstools/css-calc` to 3.4.4.
 Update dependency `@csstools/css-parser-algorithms` to 4.0.3.
 
 * __[maintenance]__
+Update dependency `@csstools/css-syntax-patches-for-csstree` to 1.1.17.
+
+* __[maintenance]__
 Update dependency `@csstools/css-tokenizer` to 4.0.3.
 
 * __[maintenance]__
