@@ -10,6 +10,11 @@ Since [Plotly.js](https://plotly.com/javascript/) is the main dependency of this
 application, major version changes in Plotly.js will also trigger a major
 version change in this application.
 
+## Version 7.?.? (2026-11-??)
+
+* __[maintenance]__
+Update dependencies `tldts` + `tldts-core` to 7.5.5.
+
 ## Version 7.0.5 (2026-11-16)
 
 * __[maintenance]__
