@@ -13,6 +13,12 @@ version change in this application.
 ## Version 7.?.? (2026-11-??)
 
 * __[maintenance]__
+Update dependency `@csstools/color-helpers` to 6.1.3.
+
+* __[maintenance]__
+Update dependency `@csstools/css-calc` to 3.4.4.
+
+* __[maintenance]__
 Update dependency `@csstools/css-parser-algorithms` to 4.0.3.
 
 * __[maintenance]__
