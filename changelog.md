@@ -13,6 +13,12 @@ version change in this application.
 ## Version 7.?.? (2026-11-??)
 
 * __[maintenance]__
+Update dependency `@csstools/css-parser-algorithms` to 4.0.3.
+
+* __[maintenance]__
+Update dependency `@csstools/css-tokenizer` to 4.0.3.
+
+* __[maintenance]__
 Update dependencies `tldts` + `tldts-core` to 7.5.5.
 
 ## Version 7.0.5 (2026-11-16)
