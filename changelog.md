@@ -34,7 +34,7 @@ Update dependency `@csstools/css-tokenizer` to 4.0.3.
 Update dependency `source-map-js` to 1.2.4.
 
 * __[maintenance]__
-Update dependencies `tldts` + `tldts-core` to 7.5.5.
+Update dependencies `tldts` + `tldts-core` to 7.6.2.
 
 ## Version 7.0.5 (2026-11-16)
 
