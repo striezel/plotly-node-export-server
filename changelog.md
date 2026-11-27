@@ -36,6 +36,9 @@ Update dependency `source-map-js` to 1.2.4.
 * __[maintenance]__
 Update dependencies `tldts` + `tldts-core` to 7.6.2.
 
+* __[maintenance]__
+Update dependency `ws` to 8.23.1.
+
 ## Version 7.0.5 (2026-11-16)
 
 * __[maintenance]__
