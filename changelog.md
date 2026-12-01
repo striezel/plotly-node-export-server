@@ -31,7 +31,10 @@ Update dependency `@csstools/css-syntax-patches-for-csstree` to 1.1.17.
 Update dependency `@csstools/css-tokenizer` to 4.0.3.
 
 * __[maintenance]__
-Update dependency `source-map-js` to 1.2.4.
+Update dependency `lru-cache` to 11.5.4.
+
+* __[maintenance]__
+Update dependency `source-map-js` to 1.3.0.
 
 * __[maintenance]__
 Update dependencies `tldts` + `tldts-core` to 7.6.4.
